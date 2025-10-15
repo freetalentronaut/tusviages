@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>About & Testimonials — Tus Viages</title>
+  <meta name="theme-color" content="#0C1216"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config={theme:{extend:{
+      fontFamily:{display:["Playfair Display","ui-serif"],body:["Inter","ui-sans-serif"]},
+      colors:{coal:"#0C1216",onyx:"#121A20",line:"rgba(255,255,255,.12)",aqua:"#5FE1F7"},
+      boxShadow:{soft:"0 18px 50px rgba(0,0,0,.20)",glow:"0 14px 44px rgba(40,209,245,.35)"},
+      borderRadius:{card:"1.25rem"},
+      backgroundImage:{hero:"linear-gradient(180deg, rgba(12,18,22,.45), rgba(12,18,22,.85)), url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600&auto=format&fit=crop')"}
+    }}}
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+  <style>
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:translateY(0)}
+    .btn-shimmer{background-image:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0));background-size:200% 100%}
+    .fab{position:fixed;z-index:60;right:max(env(safe-area-inset-right,0px),16px);bottom:calc(env(safe-area-inset-bottom,0px) + 16px)}
+    .nav-link{padding:.5rem .75rem;border-radius:.75rem}
+    .nav-link:hover,.nav-link[aria-current="page"]{background:rgba(255,255,255,.08)}
+  </style>
+</head>
+<body class="bg-coal text-white font-body antialiased">
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-coal/80 backdrop-blur border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 sm:h-20 flex items-center gap-4">
+        <a href="index.html" class="flex items-center gap-3" aria-label="Home">
+          <img src="companylogo.jpg" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-cover border border-line" alt="Logo"/>
+          <div class="leading-none">
+            <p class="font-display text-xl sm:text-2xl">Tus Viages</p>
+            <p class="text-[11px] text-[#a9cbd5] tracking-[.22em] uppercase">Your Travel Buddy</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-1 ml-auto text-sm">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="destinations.html">Destinations</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="about-testimonials.html" aria-current="page">About & Testimonials</a>
+          <a class="nav-link" href="enquiry.html">Enquiry</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+        <a href="enquiry.html" class="hidden md:inline-flex relative items-center rounded-full bg-aqua text-black px-4 py-2 shadow-glow">
+          <span class="btn-shimmer absolute inset-0 rounded-full opacity-0 hover:opacity-100 animate-[shimmer_2.3s_linear_infinite]"></span>Plan Trip
+        </a>
+        <button id="mbtn" class="md:hidden ml-auto p-2 border border-line rounded-lg" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <!-- mobile drawer -->
+    <div id="mnav" class="hidden md:hidden border-t border-line bg-coal/95">
+      <div class="max-w-7xl mx-auto px-4 py-4 grid grid-cols-1 gap-2 text-sm">
+        <a class="mnavlink nav-link" href="index.html">Home</a>
+        <a class="mnavlink nav-link" href="destinations.html">Destinations</a>
+        <a class="mnavlink nav-link" href="services.html">Services</a>
+        <a class="mnavlink nav-link" href="about-testimonials.html" aria-current="page">About & Testimonials</a>
+        <a class="mnavlink nav-link" href="enquiry.html">Enquiry</a>
+        <a class="mnavlink nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="py-14 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <h1 class="font-display text-4xl sm:text-6xl">About Tus Viages</h1>
+          <div class="mt-6 space-y-6">
+            <div>
+              <h2 class="font-display text-2xl text-aqua">Our Story</h2>
+              <p class="mt-2 text-white/85">Tus Viages is a partnership-based company established in 2022. Due to certain circumstances, we haven't been able to showcase our capabilities to the industry until now. But now, we are here to assist you in your next tour.</p>
+              <p class="mt-2 text-white/85">Before adopting our current name in the travel industry, we have successfully managed numerous packages. Till now, we have served over 100+ packages and trips to our clients. We believe in satisfied clients and strive to exceed expectations in every journey.</p>
+            </div>
+            <div>
+              <h2 class="font-display text-2xl text-aqua">Our Team</h2>
+              <div class="mt-4 space-y-4">
+                <div>
+                  <h3 class="font-semibold text-lg">Mr. Animesh Sarkar</h3>
+                  <p class="text-white/75">Co-Founder & Sales & Operation Head</p>
+                  <p class="text-white/75">Experience: 12+ Years</p>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-lg">Mr. Abhijit Roy</h3>
+                  <p class="text-white/75">Co-Founder & Passport Visa Assistance Head</p>
+                  <p class="text-white/75">Experience: 12+ Years</p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h2 class="font-display text-2xl text-aqua">Our Mission</h2>
+              <p class="mt-2 text-white/85">Our mission is to serve the best to our clients so that they feel their money is worthy. We aim to achieve 1000+ tour packages in the next 6 months, ensuring every trip is memorable and value-driven.</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=800&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover rounded-[2rem]" alt="About Us">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="py-14 md:py-24 bg-onyx">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-4xl sm:text-6xl">What Our Travelers Say</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="reveal rounded-card border border-line bg-coal p-6 shadow-soft">
+          <p class="text-white/85 italic">"Amazing experience! The team took care of everything, and our trip to Sikkim was unforgettable."</p>
+          <p class="mt-4 font-semibold">- Priya Sharma</p>
+        </div>
+        <div class="reveal rounded-card border border-line bg-coal p-6 shadow-soft">
+          <p class="text-white/85 italic">"Professional service and great value. Highly recommend for group tours."</p>
+          <p class="mt-4 font-semibold">- Rajesh Kumar</p>
+        </div>
+        <div class="reveal rounded-card border border-line bg-coal p-6 shadow-soft">
+          <p class="text-white/85 italic">"Our honeymoon in Meghalaya was perfect, thanks to Tus Viages' attention to detail."</p>
+          <p class="mt-4 font-semibold">- Anjali & Rohan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-line bg-onyx">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-sm text-white/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="companylogo.jpg" class="h-9 w-9 rounded-lg border border-line" alt="Logo"/><span class="font-display text-lg">Tus Viages</span>
+      </div>
+      <p>© <span id="year"></span> Tus Viages · Designed by <a class="underline" href="https://www.talentronaut.in" target="_blank">Talentronaut Technologies</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/919933676066" class="fab grid place-items-center rounded-full border border-line bg-[#25D366] text-white shadow-soft hover:shadow-glow" target="_blank" rel="noopener" title="Chat on WhatsApp" style="width:64px;height:64px;">
+    <svg viewBox="0 0 32 32" class="w-7 h-7"><path fill="currentColor" d="M19.1 17.2c-.3-.1-1-.5-1.1-.6s-.3-.1-.5.1-.6.7-.8.8-.3.1-.5 0c-1-.5-1.9-1.1-2.7-2-.2-.3-.5-.6-.1-1 .3-.4.6-.7.6-1.1 0-.1 0-.2 0-.3s0-.2-.1-.3c-.1-.3-.5-.8-.7-1.1-.2-.3-.4-.3-.6-.3h-.5c-.2 0-.3 0-.5.2-.2.2-.7.7-.7 1.7s.8 2 .9 2.1c.1.2 1.6 2.5 3.9 3.5 2.3.9 2.3.6 2.7.6s1.3-.5 1.5-1 .2-1 .2-1c0-.1-.1-.2-.4-.3m-3.1 6.3c-1.9 0-3.7-.6-5.2-1.7l-3.7 1 1-3.6c-1.2-1.6-1.9-3.5-1.9-5.5C6.2 8.4 10.6 4 16 4s9.8 4.4 9.8 9.8-4.4 9.7-9.8 9.7"/></svg>
+  </a>
+
+  <script>
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const b=document.getElementById('mbtn'),m=document.getElementById('mnav');
+    b&&b.addEventListener('click',()=>m.classList.toggle('hidden'));
+    document.querySelectorAll('#mnav .mnavlink').forEach(a=>a.addEventListener('click',()=>m.classList.add('hidden')));
+  </script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Services — Tus Viages</title>
+  <meta name="theme-color" content="#0C1216"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config={theme:{extend:{
+      fontFamily:{display:["Playfair Display","ui-serif"],body:["Inter","ui-sans-serif"]},
+      colors:{coal:"#0C1216",onyx:"#121A20",line:"rgba(255,255,255,.12)",aqua:"#5FE1F7"},
+      boxShadow:{soft:"0 18px 50px rgba(0,0,0,.20)",glow:"0 14px 44px rgba(40,209,245,.35)"},
+      borderRadius:{card:"1.25rem"},
+      backgroundImage:{
+        hero:"linear-gradient(180deg, rgba(12,18,22,.45), rgba(12,18,22,.85)), url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600&auto=format&fit=crop')"
+      }
+    }}}
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+  <style>
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:translateY(0)}
+    .btn-shimmer{background-image:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0));background-size:200% 100%}
+    .fab{position:fixed;z-index:60;right:max(env(safe-area-inset-right,0px),16px);bottom:calc(env(safe-area-inset-bottom,0px) + 16px)}
+    .nav-link{padding:.5rem .75rem;border-radius:.75rem}
+    .nav-link:hover,.nav-link[aria-current="page"]{background:rgba(255,255,255,.08)}
+    .tilt{transition:transform .35s ease, box-shadow .35s ease}
+    .tilt:hover{transform:translateY(-6px); box-shadow:0 28px 60px rgba(0,0,0,.25)}
+  </style>
+</head>
+<body class="bg-coal text-white font-body antialiased">
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-coal/80 backdrop-blur border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 sm:h-20 flex items-center gap-4">
+        <a href="index.html" class="flex items-center gap-3" aria-label="Home">
+          <img src="companylogo.jpg" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-cover border border-line" alt="Logo"/>
+          <div class="leading-none">
+            <p class="font-display text-xl sm:text-2xl">Tus Viages</p>
+            <p class="text-[11px] text-[#a9cbd5] tracking-[.22em] uppercase">Your Travel Buddy</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-1 ml-auto text-sm">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="destinations.html">Destinations</a>
+          <a class="nav-link" href="services.html" aria-current="page">Services</a>
+          <a class="nav-link" href="about-testimonials.html">About & Testimonials</a>
+          <a class="nav-link" href="enquiry.html">Enquiry</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+        <a href="enquiry.html" class="hidden md:inline-flex relative items-center rounded-full bg-aqua text-black px-4 py-2 shadow-glow">
+          <span class="btn-shimmer absolute inset-0 rounded-full opacity-0 hover:opacity-100 animate-[shimmer_2.3s_linear_infinite]"></span>Plan Trip
+        </a>
+        <button id="mbtn" class="md:hidden ml-auto p-2 border border-line rounded-lg" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <!-- mobile drawer -->
+    <div id="mnav" class="hidden md:hidden border-t border-line bg-coal/95">
+      <div class="max-w-7xl mx-auto px-4 py-4 grid grid-cols-1 gap-2 text-sm">
+        <a class="mnavlink nav-link" href="index.html">Home</a>
+        <a class="mnavlink nav-link" href="destinations.html">Destinations</a>
+        <a class="mnavlink nav-link" href="services.html" aria-current="page">Services</a>
+        <a class="mnavlink nav-link" href="about-testimonials.html">About & Testimonials</a>
+        <a class="mnavlink nav-link" href="enquiry.html">Enquiry</a>
+        <a class="mnavlink nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (subtle) -->
+  <section class="bg-hero bg-cover bg-center border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+      <div class="text-center">
+        <h1 class="font-display text-4xl sm:text-6xl">Our Services</h1>
+        <p class="mt-4 text-white/85 max-w-2xl mx-auto">End-to-end travel support — fast, reliable, and crafted around you.</p>
+        <div class="mt-8">
+          <a href="enquiry.html" class="relative inline-flex items-center rounded-full bg-aqua text-black px-6 py-3 shadow-glow">
+            <span class="btn-shimmer absolute inset-0 rounded-full opacity-0 hover:opacity-100 animate-[shimmer_2.3s_linear_infinite]"></span>Start Your Plan
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE SERVICES (brief & visual) -->
+  <section class="py-14 md:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="font-display text-3xl sm:text-4xl">Core Travel Solutions</h2>
+        <p class="mt-3 text-white/75">Everything you need for a smooth, memorable journey — from visas to vehicles.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Customized Package Tours -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1200&auto=format&fit=crop" alt="Tailor-made itineraries" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Personalized</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Customized Package Tours</h3>
+            <p class="mt-2 text-white/80">Itineraries tailored to your pace, interests, and budget — no cookie-cutters.</p>
+          </div>
+        </article>
+
+        <!-- Premium Transport & Stays -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1535827841776-24afc1e255ac?q=80&w=1200&auto=format&fit=crop" alt="Premium transport and hotels" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Comfort</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Premium Transport & Accommodation</h3>
+            <p class="mt-2 text-white/80">Curated vehicles and stays for safety, convenience, and a little indulgence.</p>
+          </div>
+        </article>
+
+        <!-- Passport & Visa -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="passport.jpg" alt="Passport and visa support" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Assistance</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Passport & Visa Assistance</h3>
+            <p class="mt-2 text-white/80">Paperwork made easy — guidance on requirements, forms, and timelines.</p>
+          </div>
+        </article>
+
+        <!-- Flight & Train Tickets -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="flight.jpeg" alt="Flight and train bookings" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Bookings</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Flight & Train Tickets</h3>
+            <p class="mt-2 text-white/80">Smart routing and reliable schedules — domestic & international.</p>
+          </div>
+        </article>
+
+        <!-- Car Rental -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=1200&auto=format&fit=crop" alt="Car rental service" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">On-ground</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Car Rental Service</h3>
+            <p class="mt-2 text-white/80">Hatchback to luxury — verified drivers, clean cabs, transparent pricing.</p>
+          </div>
+        </article>
+
+        <!-- Adventure & Trekking -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="adventure.jpg" alt="Adventure & trekking" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Thrill</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Adventure & Trekking</h3>
+            <p class="mt-2 text-white/80">Certified leaders, permits, gear hints — you bring the spirit.</p>
+          </div>
+        </article>
+
+        <!-- Cultural & Educational Tours -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="culture.jpeg" alt="Cultural and educational tours" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Insight</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Cultural & Educational Tours</h3>
+            <p class="mt-2 text-white/80">Museums, monasteries, field visits — curated for context and learning.</p>
+          </div>
+        </article>
+
+        <!-- Honeymoon & Day Trips -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="couple.jpg" alt="Honeymoon and day trips" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Specials</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Honeymoon & Day Trips</h3>
+            <p class="mt-2 text-white/80">Romantic escapes and quick getaways — easy to plan, hard to forget.</p>
+          </div>
+        </article>
+
+        <!-- Personalized Attention -->
+        <article class="reveal tilt rounded-card overflow-hidden border border-line bg-onyx shadow-soft">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?q=80&w=1200&auto=format&fit=crop" alt="Personalized attention" class="w-full h-44 object-cover"/>
+            <span class="absolute top-3 left-3 text-[10px] bg-white/85 text-black border border-line px-2 py-1 rounded-full">Care</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-xl">Personalized Attention</h3>
+            <p class="mt-2 text-white/80">Dedicated coordination, 24/7 helpline, and meticulous detail on every leg.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- CTA strip -->
+      <div class="reveal mt-14 rounded-card border border-line bg-onyx p-6 sm:p-8 shadow-soft text-center">
+        <h4 class="font-display text-2xl">Ready to get started?</h4>
+        <p class="mt-2 text-white/80">Tell us your dates and preferences — we’ll craft the rest.</p>
+        <div class="mt-5 flex items-center justify-center gap-3">
+          <a href="enquiry.html" class="relative inline-flex items-center rounded-full bg-aqua text-black px-6 py-3 shadow-glow">
+            <span class="btn-shimmer absolute inset-0 rounded-full opacity-0 hover:opacity-100 animate-[shimmer_2.3s_linear_infinite]"></span>Submit Enquiry
+          </a>
+          <a href="https://wa.me/919933676066" target="_blank" rel="noopener" class="inline-flex items-center rounded-full border border-line px-6 py-3 hover:bg-white/10">
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-line bg-onyx">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-sm text-white/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="companylogo.jpg" class="h-9 w-9 rounded-lg border border-line" alt="Logo"/><span class="font-display text-lg">Tus Viages</span>
+      </div>
+      <p>© <span id="year"></span> Tus Viages · Designed by <a class="underline" href="https://www.talentronaut.in" target="_blank">Talentronaut Technologies</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/919933676066" class="fab grid place-items-center rounded-full border border-line bg-[#25D366] text-white shadow-soft hover:shadow-glow" target="_blank" rel="noopener" title="Chat on WhatsApp" style="width:64px;height:64px;">
+    <svg viewBox="0 0 32 32" class="w-7 h-7"><path fill="currentColor" d="M19.1 17.2c-.3-.1-1-.5-1.1-.6s-.3-.1-.5.1-.6.7-.8.8-.3.1-.5 0c-1-.5-1.9-1.1-2.7-2-.2-.3-.5-.6-.1-1 .3-.4.6-.7.6-1.1 0-.1 0-.2 0-.3s0-.2-.1-.3c-.1-.3-.5-.8-.7-1.1-.2-.3-.4-.3-.6-.3h-.5c-.2 0-.3 0-.5.2-.2.2-.7.7-.7 1.7s.8 2 .9 2.1c.1.2 1.6 2.5 3.9 3.5 2.3.9 2.3.6 2.7.6s1.3-.5 1.5-1 .2-1 .2-1c0-.1-.1-.2-.4-.3m-3.1 6.3c-1.9 0-3.7-.6-5.2-1.7l-3.7 1 1-3.6c-1.2-1.6-1.9-3.5-1.9-5.5C6.2 8.4 10.6 4 16 4s9.8 4.4 9.8 9.8-4.4 9.7-9.8 9.7"/></svg>
+  </a>
+
+  <script>
+    // reveal on scroll
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+    document.getElementById('year').textContent=new Date().getFullYear();
+
+    // mobile nav
+    const b=document.getElementById('mbtn'),m=document.getElementById('mnav');
+    b&&b.addEventListener('click',()=>m.classList.toggle('hidden'));
+    document.querySelectorAll('#mnav .mnavlink').forEach(a=>a.addEventListener('click',()=>m.classList.add('hidden')));
+  </script>
+</body>
+</html>
